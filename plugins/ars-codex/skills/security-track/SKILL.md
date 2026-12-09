@@ -17,7 +17,7 @@ description: >
   contribution, experiment design, falsification, run experiments, improve
   method, method substitution, rename check, prior art check, taxonomy,
   define categories, security framing, dissect this paper, peruse this paper, peruse paper, introduction
-  structure, subfield reviewer bar, retrospective, lessons learned, knowledge index, mentor me, guide me step by step, be my research mentor, multi-agent lab, research team roles, Reviewer #2, claims register, reject reasons, agent refused, pre-registration, pre-register, research integrity, cherry-picking, seed hacking, HARKing, data leakage, eval-set overfitting, reproducibility check, humanize, humanizer, polish prose, language polish, de-slop, remove AI tells, AI slop, clarity pass, find research topic, scout topic, research gap mapping, Elicit, Litmaps, verify research topic, topic verification, stress-test my topic, novelty check, build on this paper.
+  structure, subfield reviewer bar, retrospective, lessons learned, knowledge index, mentor me, guide me step by step, be my research mentor, Reviewer #2, claims register, reject reasons, agent refused, pre-registration, pre-register, research integrity, cherry-picking, seed hacking, HARKing, data leakage, eval-set overfitting, reproducibility check, humanize, humanizer, polish prose, language polish, de-slop, remove AI tells, AI slop, clarity pass, find research topic, scout topic, research gap mapping, Elicit, Litmaps, verify research topic, topic verification, stress-test my topic, novelty check, build on this paper.
 metadata:
   version: "0.1.0"
   last_updated: "2026-12-09"
@@ -94,7 +94,7 @@ Read the relevant reference BEFORE the corresponding task:
 | SoK or other systematic-literature paper: screening records against fixed eligibility criteria (two blinded AI reviewers + adjudicator, PRISMA 2020 counts, kappa) — write the criteria in security terms (threat model, attacker capability, evaluation setting), not a clinical protocol | the `sr-screener` skill (after `ars-lit-review` has built the record set) |
 | Finding / scouting a research topic, gap mapping with Elicit + Litmaps, building on one baseline paper (which front-end at which stage, and what its verdict counts for) | `references/topic_scouting_overlay.md` |
 | Verifying a chosen topic before method work (12 questions, go / revise / stop) | `references/topic_verification_gate.md` |
-| Running the project as a multi-agent lab: roles by function (Advisor and Reviewer #2, Researcher and coordinator, Experimenter; assigned per project, never by the skill), who writes which file, the independent-check matrix, gates 1–4, claims and reject-reasons registers, refusal routing, authorization scope | `references/lab_orchestration_protocol.md` |
+| Gates 1–4, the claims and reject-reasons registers, what an independent check must contain, refusals and authorization scope | `references/gates_and_registers.md` |
 | Research loop: gap → RQ → method proposal/evaluation (novelty & contribution) → experiment design/run → bounded improvement → paper | `references/research_loop_protocol.md` |
 | Pre-registering an experiment / evaluation integrity / research-integrity self-audit (freeze success criteria before running, no cherry-picking, anti-HARKing, claim-vs-artifact) — load at S4/S5, S7/S8, S8.5 | `references/research_integrity_protocol.md` |
 | Step-by-step Socratic mentor (idea→submission, one step per turn, stateful) — NOT ars-plan's whole-plan-at-once | `references/security_mentor_protocol.md` |
