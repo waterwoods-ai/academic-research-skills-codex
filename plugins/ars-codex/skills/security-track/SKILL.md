@@ -77,6 +77,7 @@ Read the relevant reference BEFORE the corresponding task:
 | Venue choice, submission planning | `references/big4_venue_profiles.md` + `references/deadlines_current.md` |
 | Planning / outlining / writing / drafting / revising (ars-plan, ars-outline, ars-full) — use the security chapter structure, NOT IMRaD | `references/security_paper_conventions.md` |
 | Polishing AI-assisted prose of a security paper (de-slop, remove AI tells, match claims to evidence) — drive the standalone `academic-humanizer` skill with security-venue calibration; run at S8 / revision AFTER content is frozen | `references/security_humanizing_overlay.md` |
+| A new topic or a pivot, before any experiment script, container, build, download or GPU job: the five Day-0 checks (architecture first, primary sources read in full to kill it first, a novelty sentence before any phenomenon or breadth gate, no artifact-chasing pivot, a one-page pre-mortem with an adversarial check) | `references/day0_stop_loss_gate.md` |
 | New research idea — is this a security paper? (framing / novelty type) | `references/security_framing_protocol.md` |
 | Building or checking a threat model | `references/threat_model_workbench.md` |
 | A gap found in the corpus, before any RQ is built on it; a reviewer's prior-work objection before any claim narrows; scope drift over review rounds | `references/gap_deep_dive_protocol.md` |
@@ -95,7 +96,7 @@ Read the relevant reference BEFORE the corresponding task:
 | SoK or other systematic-literature paper: screening records against fixed eligibility criteria (two blinded AI reviewers + adjudicator, PRISMA 2020 counts, kappa) — write the criteria in security terms (threat model, attacker capability, evaluation setting), not a clinical protocol | the `sr-screener` skill (after `ars-lit-review` has built the record set) |
 | Finding / scouting a research topic, gap mapping with Elicit + Litmaps, building on one baseline paper (which front-end at which stage, and what its verdict counts for) | `references/topic_scouting_overlay.md` |
 | Verifying a chosen topic before method work (12 questions, go / revise / stop) | `references/topic_verification_gate.md` |
-| Gates 1–4, the claims and reject-reasons registers, what an independent check must contain, refusals and authorization scope | `references/gates_and_registers.md` |
+| The Day-0 gate and Gates 1–4, the claims and reject-reasons registers, what an independent check must contain, refusals and authorization scope | `references/gates_and_registers.md` |
 | Research loop: gap → RQ → method proposal/evaluation (novelty & contribution) → experiment design/run → bounded improvement → paper | `references/research_loop_protocol.md` |
 | Pre-registering an experiment / evaluation integrity / research-integrity self-audit (freeze success criteria before running, no cherry-picking, anti-HARKing, claim-vs-artifact) — load at S4/S5, S7/S8, S8.5 | `references/research_integrity_protocol.md` |
 | Step-by-step Socratic mentor (idea→submission, one step per turn, stateful) — NOT ars-plan's whole-plan-at-once | `references/security_mentor_protocol.md` |
